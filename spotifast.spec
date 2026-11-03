@@ -9,7 +9,7 @@
 %endif
 
 Name:           spotifast
-Version:        0.16.0
+Version:        0.17.1
 Release:        %autorelease
 Summary:        Native, fast Spotify client
 License:        MIT
